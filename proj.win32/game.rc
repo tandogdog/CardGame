@@ -1,0 +1,6 @@
+#include "resource.h"
+
+#if defined(_WIN32)
+IDI_APPICON               ICON                    "res/app.ico"
+IDI_APPICON_SMALL         ICON                    "res/app.ico"
+#endif
